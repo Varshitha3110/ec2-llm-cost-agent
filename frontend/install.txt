@@ -1,0 +1,5 @@
+# 1. Install Tailwind v3, PostCSS, and Autoprefixer explicitly
+npm install -D tailwindcss@3 postcss autoprefixer
+
+# 2. Generate configuration files using npx
+npx tailwindcss init -p
